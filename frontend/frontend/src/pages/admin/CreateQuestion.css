@@ -1,0 +1,56 @@
+.create-question-page {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f9fafb;
+}
+
+.create-question-content {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.create-question-form {
+  width: 100%;
+  max-width: 600px;
+  background: white;
+  padding: 36px;
+  border-radius: 16px;
+  box-shadow: 0 14px 40px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.create-question-form input,
+.create-question-form select {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+}
+
+.form-actions button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.save-btn {
+  background: #4f46e5;
+  color: white;
+}
+
+.cancel-btn {
+  background: #e5e7eb;
+}

@@ -1,0 +1,48 @@
+.leaderboard-page {
+  width: 100vw;
+  min-height: 100vh;
+  background: #f9fafb;
+  padding: 40px 20px;
+}
+
+.leaderboard-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.leaderboard-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.leaderboard-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.leaderboard-actions select,
+.leaderboard-actions button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+.leaderboard-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.leaderboard-table th,
+.leaderboard-table td {
+  padding: 12px;
+  text-align: center;
+}
+
+.leaderboard-table thead {
+  background: #eef2ff;
+}

@@ -1,0 +1,122 @@
+/* FULL PAGE */
+.test-page {
+  width: 100vw;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f9fafb;
+}
+
+/* CONTENT AREA */
+.test-content {
+  flex: 1;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* ⬅ center everything horizontally */
+}
+
+/* TITLE + BUTTON */
+.test-title-section {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* ⬅ center title + button */
+  gap: 16px;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.test-title-section h2 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* CREATE TEST BUTTON */
+.create-test-btn {
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-test-btn:hover {
+  background: #4338ca;
+}
+
+/* EMPTY STATE */
+.empty-msg {
+  font-size: 16px;
+  font-weight: 600;
+  color: #6b7280;
+  margin-top: 20px;
+}
+
+/* GRID WRAPPER */
+.test-grid {
+  width: 100%;
+  max-width: 1200px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 32px;
+  justify-items: center;   /* ⬅ center cards inside grid */
+}
+
+/* TEST CARD */
+.test-card {
+  width: 100%;
+  max-width: 320px;
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;      /* ⬅ center text inside card */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.test-card h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #111827;
+}
+
+/* ACTION BUTTONS */
+.test-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center; /* ⬅ center buttons */
+}
+
+.test-actions button {
+  flex: 1;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.test-actions button.secondary {
+  background: #10b981;
+}
+
+.test-actions button:hover {
+  opacity: 0.9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .test-title-section h2 {
+    font-size: 26px;
+  }
+}
